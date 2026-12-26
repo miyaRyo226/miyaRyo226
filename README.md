@@ -14,7 +14,6 @@
 ### 👨‍💻 About Me
 
 - 🏠 Lives in Nagano, Japan.
-- 🏢 Engineer at Hajimari Inc.
 - 💡 Interested in MCP tools.
 - 🗣️ Known as miyamon.
 
